@@ -1,0 +1,16 @@
+node_modules/
+.svelte-kit/
+.next/
+.open-next/
+.env
+.env*.local
+!.env.example
+.DS_Store
+dist/
+.wrangler/
+node_modules/.cache/
+
+# v0 legacy (safe to remove if unused)
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts

@@ -1,0 +1,27 @@
+{
+  "name": "liquidprimitives",
+  "version": "0.1.0",
+  "description": "Scroll-driven landing page (SvelteKit, Tailwind v4, Cloudflare Pages)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "deploy": "vite build && wrangler pages deploy",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-cloudflare": "^7.0.0",
+    "@sveltejs/kit": "^2.16.0",
+    "@sveltejs/vite-plugin-svelte": "^5.0.0",
+    "@tailwindcss/vite": "^4.2.0",
+    "svelte": "^5.19.0",
+    "svelte-check": "^4.0.0",
+    "tailwindcss": "^4.2.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.0",
+    "wrangler": "^4.74.0"
+  }
+}
